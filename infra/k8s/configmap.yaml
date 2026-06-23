@@ -1,0 +1,32 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: novaagent-config
+  namespace: novaagent
+  labels:
+    app.kubernetes.io/name: novaagent
+    app.kubernetes.io/component: backend
+data:
+  # ── Application ──────────────────────────────────────────────────
+  ENVIRONMENT: "production"
+  LOG_LEVEL: "info"
+
+  # ── LLM Provider ─────────────────────────────────────────────────
+  LLM_PROVIDER: "openai"
+
+  # ── Qdrant (vector store) ────────────────────────────────────────
+  QDRANT_HOST: "qdrant"
+  QDRANT_PORT: "6333"
+
+  # ── Redis (semantic cache) ───────────────────────────────────────
+  REDIS_URL: "redis://redis:6379/0"
+
+  # ── Embedding ────────────────────────────────────────────────────
+  EMBEDDING_MODEL: "sentence-transformers/all-MiniLM-L6-v2"
+
+  # ── CORS ─────────────────────────────────────────────────────────
+  CORS_ORIGINS: "https://novaagent.local,https://app.novaagent.dev"
+
+  # ── API Behaviour ────────────────────────────────────────────────
+  MAX_ITERATIONS: "10"
+  STREAM_TOKEN_DELAY_MS: "0"           # disable simulated delay in production
