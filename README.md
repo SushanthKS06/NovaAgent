@@ -1,8 +1,5 @@
 # NovaAgent — Multi-Agent Reasoning System
 
-[![CI](https://github.com/your-org/nova-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/your-org/nova-agent/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/your-org/nova-agent/branch/main/graph/badge.svg)](https://codecov.io/gh/your-org/nova-agent)
-
 **NovaAgent** is a production-grade multi-agent reasoning system that decomposes complex user queries, retrieves relevant knowledge, reasons step-by-step, optionally executes code, and self-evaluates its output before returning an answer. It combines **Hybrid RAG**, **LangGraph orchestration**, **secure code execution**, and **quality-gated validation** in a single streaming API.
 
 ---
